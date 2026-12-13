@@ -31,20 +31,44 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - uses: actions/upload-pages-artifact@v3
+      - name: Record the source revision
+        run: printf '{"commit":"%s"}\n' "$GITHUB_SHA" > dist/version.json
+      - uses: actions/upload-artifact@v4
         with:
-          path: dist
+          name: site
+          path: dist/
+          retention-days: 1
 
-  deploy:
+  publish:
     needs: build
     runs-on: ubuntu-latest
     permissions:
-      contents: read
+      contents: write
       pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.publish.outputs.page_url }}
     steps:
-      - uses: actions/deploy-pages@v4
-        id: publish
+      - uses: actions/checkout@v5
+        with:
+          ref: gh-pages
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: ${{ runner.temp }}/site
+      - name: Update the publishing branch
+        run: |
+          set -eu
+          test -s "$RUNNER_TEMP/site/index.html"
+          test -s "$RUNNER_TEMP/site/app.js"
+          rsync -a --delete --exclude='.git' "$RUNNER_TEMP/site/" ./
+          touch .nojekyll
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --all
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish portfolio from $GITHUB_SHA"
+            git push origin HEAD:gh-pages
+          fi
+      # Push events created with GITHUB_TOKEN do not start Pages builds.
+      - name: Request the Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
