@@ -44,7 +44,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      pages: write
     steps:
       - uses: actions/checkout@v5
         with:
@@ -67,8 +66,3 @@ jobs:
             git commit -m "Publish portfolio from $GITHUB_SHA"
             git push origin HEAD:gh-pages
           fi
-      # Push events created with GITHUB_TOKEN do not start Pages builds.
-      - name: Request the Pages build
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
