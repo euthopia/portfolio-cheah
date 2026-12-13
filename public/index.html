@@ -41,7 +41,7 @@
               /></svg
           ></a>
           <nav>
-            <a href="#playground">Playground</a><a href="#work">Work</a
+            <a href="#work">Work</a><a href="#playground">Playground</a
             ><a href="#experience">Experience</a><a href="#about">About</a>
           </nav>
           <div class="tools">
@@ -68,24 +68,19 @@
               in production.
             </p>
             <div class="actions">
-              <a class="pill" href="#playground"
-                >Explore in 3D
-                <svg viewBox="0 0 20 20">
-                  <rect x="2" y="2" width="6" height="6" rx="1" />
-                  <rect x="12" y="2" width="6" height="6" rx="1" />
-                  <rect x="2" y="12" width="6" height="6" rx="1" />
-                  <rect x="12" y="12" width="6" height="6" rx="1" /></svg
-              ></a>
+              <a class="pill" href="#work">See my work</a>
               <a
-                class="git"
-                href="https://github.com/euthopia"
-                target="_blank"
-                rel="noopener"
-                ><svg viewBox="0 0 24 24" fill="currentColor">
+                class="cv"
+                href="Cheah-Chern-Eu-CV.pdf"
+                download="Cheah-Chern-Eu-CV.pdf"
+                >Download CV</a
+              >
+              <a class="explore" href="#playground"
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
                   <path
-                    d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.26.8-.58v-2.23c-3.34.72-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.09-.74.09-.74 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.31-5.47-1.34-5.47-5.94 0-1.31.47-2.39 1.24-3.23-.13-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18a4.66 4.66 0 0 1 1.24 3.23c0 4.61-2.81 5.63-5.49 5.93.43.38.82 1.1.82 2.23v3.3c0 .32.2.69.82.57A12 12 0 0 0 12 .5Z"
+                    d="M12 2 2.8 7v10L12 22l9.2-5V7Z M2.8 7l9.2 5 9.2-5 M12 12v10"
                   /></svg
-                >GitHub</a
+                >Explore in 3D</a
               >
             </div>
           </div>
@@ -112,6 +107,87 @@
             ><b id="shape" aria-live="polite">Torus</b
             ><button id="next" aria-label="Next sculpture">›</button>
           </div>
+        </div>
+      </section>
+      <aside class="highlights" aria-label="Career highlights">
+        <div>
+          <strong>APAC first<span>.</span></strong>
+          <p>
+            I moved a customer’s AI workload from NVIDIA H200 GPUs to Huawei
+            Ascend NPUs, from proof of concept to production.
+          </p>
+        </div>
+        <div>
+          <strong>8 architects<span>.</span></strong>
+          <p>
+            They use my agentic AI platform to prepare
+            designs in hours instead of days.
+          </p>
+        </div>
+        <div>
+          <strong>HCIE<span>.</span></strong>
+          <p>Huawei Certified ICT Expert, Cloud Solution Architect.</p>
+        </div>
+      </aside>
+      <section id="work">
+        <div class="eyebrow"><i></i>Selected work</div>
+        <article class="migration">
+          <h2>Moving production AI from GPUs to NPUs<span>.</span></h2>
+          <div>
+            <p>
+              A customer ran its AI workload on NVIDIA H200 GPUs and wanted to
+              switch to Huawei Ascend NPUs. I led the proof of concept, designed
+              the target architecture on Huawei Cloud and supported the move
+              into production.
+            </p>
+            <p>
+              It was the first project of its kind in Huawei APAC and led to a
+              recurring-revenue contract.
+            </p>
+            <div class="tech">Huawei Cloud · Ascend NPU · AI inference</div>
+          </div>
+        </article>
+        <div class="projects">
+          <article>
+            <div class="visual">
+              <canvas
+                id="network"
+                aria-label="Isometric network architecture visualisation"
+              ></canvas>
+            </div>
+            <h3>Cloud Architecture Skills</h3>
+            <p>
+              Two AI skills that map requirements to Huawei Cloud services and
+              generate editable draw.io diagrams. The second checks the
+              placement of subnets within virtual private clouds.
+            </p>
+            <a
+              href="https://github.com/euthopia/cloud-architecture-drawio-skills"
+              target="_blank"
+              rel="noopener"
+              >View project on GitHub</a
+            >
+          </article>
+          <article>
+            <div class="visual">
+              <canvas
+                id="pages"
+                aria-label="A sculptural stack of presentation slides"
+              ></canvas>
+            </div>
+            <h3>AI presentation toolkit</h3>
+            <p>
+              A workflow for creating bilingual technical decks. It checks
+              layouts and exports presentations to PDF and editable PowerPoint
+              files.
+            </p>
+            <a
+              href="https://github.com/euthopia/hw-ppt-skill"
+              target="_blank"
+              rel="noopener"
+              >View repository on GitHub</a
+            >
+          </article>
         </div>
       </section>
       <section id="playground" aria-labelledby="play-title">
@@ -158,52 +234,6 @@
           </div>
         </div>
       </section>
-      <section id="work">
-        <div class="eyebrow"><i></i>Selected work</div>
-        <h2>Architecture tools<span>.</span></h2>
-        <div class="projects">
-          <article>
-            <div class="visual">
-              <canvas
-                id="network"
-                aria-label="Isometric network architecture visualisation"
-              ></canvas>
-            </div>
-            <h3>Cloud Architecture Skills</h3>
-            <p>
-              Two AI skills that map requirements to Huawei Cloud services and
-              generate editable draw.io diagrams. The second checks the
-              placement of subnets within virtual private clouds.
-            </p>
-            <a
-              href="https://github.com/euthopia/cloud-architecture-drawio-skills"
-              target="_blank"
-              rel="noopener"
-              >View project on GitHub</a
-            >
-          </article>
-          <article>
-            <div class="visual">
-              <canvas
-                id="pages"
-                aria-label="A sculptural stack of presentation slides"
-              ></canvas>
-            </div>
-            <h3>AI presentation toolkit</h3>
-            <p>
-              A workflow for creating bilingual technical decks. It checks
-              layouts and exports presentations to PDF and editable PowerPoint
-              files.
-            </p>
-            <a
-              href="https://github.com/euthopia/hw-ppt-skill"
-              target="_blank"
-              rel="noopener"
-              >View repository on GitHub</a
-            >
-          </article>
-        </div>
-      </section>
       <section id="experience">
         <div class="eyebrow"><i></i>Experience</div>
         <h2>From code to cloud<span>.</span></h2>
@@ -214,9 +244,9 @@
           </summary>
           <p>
             I lead multi-cloud proofs of concept and assess Azure workloads for
-            migration. I built an AI platform that eight solution architects use
-            to prepare designs in hours instead of days. I also run workshops
-            for colleagues, partners and customers.
+            migration. I work with executives and engineering teams on AI
+            architecture and run workshops for colleagues, partners and
+            customers.
           </p>
         </details>
         <details>
@@ -225,10 +255,10 @@
             ><em>AI Engineer</em>
           </summary>
           <p>
-            I deployed a 32-billion-parameter language model for internal use,
-            built SQL and Python agents and automated form filling with document
-            retrieval. I ran model serving on Kubernetes and monitored it with
-            Prometheus and Grafana.
+            I deployed a private language model on-premises, built SQL and
+            Python agents with LangChain, and ran model serving on Kubernetes
+            with Prometheus and Grafana monitoring. I also built pipelines for
+            document processing and real-time machine data.
           </p>
         </details>
         <details>
@@ -237,8 +267,8 @@
             ><em>Backend Developer Intern</em>
           </summary>
           <p>
-            I worked with front-end developers and QA engineers to test web
-            applications, fix backend defects and review code.
+            I fixed backend bugs and tested features with the front-end and QA
+            teams.
           </p>
         </details>
       </section>
@@ -251,11 +281,17 @@
             shelves and count products in retail stores. Today I help teams
             decide where to run AI workloads and how to keep them reliable.
           </p>
-          <div>
+          <div class="training">
+            <h3>Education</h3>
             <strong>MSc in Artificial Intelligence</strong>Asia Pacific
-            University · 2023<strong>Information Technology (Honours)</strong
-            >HELP University · 2022<strong>Languages</strong>English, Bahasa
-            Melayu and Mandarin
+            University · 2023
+            <strong>Information Technology (Honours)</strong>HELP University ·
+            2022
+            <h3>Certifications</h3>
+            <strong>HCIE Cloud Solution Architect</strong>Huawei · 2026
+            <strong>HCIA Cloud Solution Architect</strong>Huawei · 2025
+            <h3>Languages</h3>
+            English, Bahasa Melayu and Mandarin
           </div>
         </div>
       </section>
@@ -271,6 +307,11 @@
           <a href="https://www.linkedin.com/in/cheah-chern-eu-48b3ba132/"
             >LinkedIn</a
           ><a href="https://github.com/euthopia">GitHub</a
+          ><a
+            class="cv"
+            href="Cheah-Chern-Eu-CV.pdf"
+            download="Cheah-Chern-Eu-CV.pdf"
+            >Download CV</a
           ><a href="#home">Back to top</a>
         </div>
       </footer>
