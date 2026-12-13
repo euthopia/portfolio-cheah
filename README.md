@@ -4,7 +4,7 @@
 
 I design cloud infrastructure and build AI systems that teams use in production. This portfolio lets you follow a prompt through a language model, inspect a document search pipeline and explore how an application switches clouds during an outage.
 
-**[Open the live portfolio](https://euthopia.github.io/portfolio-cheah/)** · [Download the offline version](https://github.com/euthopia/portfolio-cheah/raw/refs/heads/main/docs/portfolio.zip) · [Architecture playground](https://euthopia.github.io/portfolio-cheah/#playground) · [Selected work](https://euthopia.github.io/portfolio-cheah/#work) · [LinkedIn](https://www.linkedin.com/in/cheah-chern-eu-48b3ba132/)
+**[Open the live portfolio](https://euthopia.github.io/portfolio-cheah/)** · [Download CV](https://euthopia.github.io/portfolio-cheah/Cheah-Chern-Eu-CV.pdf) · [Download the offline version](https://github.com/euthopia/portfolio-cheah/raw/refs/heads/main/docs/portfolio.zip) · [Architecture playground](https://euthopia.github.io/portfolio-cheah/#playground) · [Selected work](https://euthopia.github.io/portfolio-cheah/#work) · [LinkedIn](https://www.linkedin.com/in/cheah-chern-eu-48b3ba132/)
 
 For offline viewing, unzip the download and open `index.html` in a browser. Keep the extracted files together. The demos run locally without an account, API key or cloud connection.
 
