@@ -4,15 +4,15 @@
 
 I design cloud infrastructure and build AI systems that teams use in production. This portfolio lets you follow a prompt through a language model, inspect a document search pipeline and explore how an application switches clouds during an outage.
 
-**[Download the interactive portfolio](https://github.com/euthopia/portforlio/raw/refs/heads/main/docs/portfolio.zip)** · [Architecture playground](#architecture-playground) · [Selected work](#selected-work) · [LinkedIn](https://www.linkedin.com/in/cheah-chern-eu-48b3ba132/)
+**[Open the live portfolio](https://euthopia.github.io/portfolio-cheah/)** · [Download the offline version](https://github.com/euthopia/portfolio-cheah/raw/refs/heads/main/docs/portfolio.zip) · [Architecture playground](https://euthopia.github.io/portfolio-cheah/#playground) · [Selected work](https://euthopia.github.io/portfolio-cheah/#work) · [LinkedIn](https://www.linkedin.com/in/cheah-chern-eu-48b3ba132/)
 
-Unzip the download and open `index.html` in a browser. Keep the extracted files together. The demos run locally without an account, API key or cloud connection.
+For offline viewing, unzip the download and open `index.html` in a browser. Keep the extracted files together. The demos run locally without an account, API key or cloud connection.
 
-[![Portfolio homepage with an interactive orange sculpture beside Cheah Chern Eu’s introduction](docs/portfolio.webp)](https://github.com/euthopia/portforlio/raw/refs/heads/main/docs/portfolio.zip)
+[![Portfolio homepage with an interactive orange sculpture beside Cheah Chern Eu’s introduction](docs/portfolio.webp)](https://euthopia.github.io/portfolio-cheah/)
 
 ## Architecture playground
 
-Select **Explore in 3D**, choose a system and press **Trace a request**. The active component lights up as each step explains a design decision. Select a component to pause the walkthrough and inspect it at your own pace.
+Select [**Explore in 3D**](https://euthopia.github.io/portfolio-cheah/#playground), choose a system and press **Trace a request**. The active component lights up as each step explains a design decision. Select a component to pause the walkthrough and inspect it at your own pace.
 
 ![Animated inference walkthrough showing the gateway, queue, accelerator and response stream](docs/inference.gif)
 
@@ -38,8 +38,8 @@ At Huawei Malaysia, I work with customers on AI deployments, cloud assessments a
 Use Node.js 22 or later with npm. The build was tested with Node.js 24.
 
 ```sh
-git clone https://github.com/euthopia/portforlio.git
-cd portforlio
+git clone https://github.com/euthopia/portfolio-cheah.git
+cd portfolio-cheah
 npm ci
 npm start
 ```
